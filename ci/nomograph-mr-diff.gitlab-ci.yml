@@ -19,7 +19,7 @@ variables:
   NOMOGRAPH_DIFF_COMPACT: "true"
 
 .nomograph-base:
-  image: rust:latest@sha256:e84068000361bf3d4a5ba2b7647f62893528b1eb9f847d7a23b493f5ce8ea254
+  image: rust:latest@sha256:a089a104fd16213868771886c1975112d67643045402da01cdce676090f1bd44
   before_script:
     - command -v ${NOMOGRAPH_BINARY} >/dev/null 2>&1 || cargo install nomograph-sysml
 
