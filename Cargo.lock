@@ -765,9 +765,9 @@ checksum = "d817e038c30374a4bcb22f94d0a8a0e216958d4c3dcde369b1439fec4bdda6e6"
 
 [[package]]
 name = "fastembed"
-version = "7.8.0"
+version = "7.8.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eb32b4b0b8ff326c8737805388b51cb326c698979ba1acb32412bdd3c52a274a"
+checksum = "fad22991af764f547f6d0cea10acdf16dfdf39c5918765e617aab5cd2029e1fc"
 dependencies = [
  "hf-hub",
  "ndarray",
